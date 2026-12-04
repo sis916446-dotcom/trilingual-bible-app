@@ -20,12 +20,10 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
-
-      - name: Install Android Platform and Build-Tools
-        run: |
-          set -e
-          yes | sdkmanager --licenses >/dev/null || true
-          sdkmanager "platforms;android-34" "build-tools;34.0.0"
+        with:
+          packages: |
+            platforms;android-34
+            build-tools;34.0.0
 
       - name: Build APK using Android SDK tools
         run: |
