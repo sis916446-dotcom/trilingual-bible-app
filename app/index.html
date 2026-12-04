@@ -8,21 +8,32 @@
 </head>
 <body>
   <header class="top-bar">
-    <h1>መጽሐፍ ቅዱስ</h1>
-
-    <div class="nav-controls">
-      <select id="book-select" aria-label="መጽሐፍ ይምረጡ"></select>
-      <select id="chapter-select" aria-label="ምዕራፍ ይምረጡ"></select>
+    <div class="top-row">
+      <div class="title-group">
+        <span class="current-ref" id="top-ref">ዘፍጥረት 1</span>
+      </div>
+      <div style="display:flex; gap:6px;">
+        <select id="book-select" class="version-badge" aria-label="መጽሐፍ ይምረጡ"></select>
+        <select id="chapter-select" class="version-badge" aria-label="ምዕራፍ ይምረጡ"></select>
+      </div>
     </div>
 
-    <div class="lang-controls">
-      <label><input type="checkbox" id="lang-om" checked /> Oromoo</label>
-      <label><input type="checkbox" id="lang-am" checked /> አማርኛ</label>
-      <label><input type="checkbox" id="lang-en" checked /> English</label>
+    <div class="filter-pills" id="lang-pills">
+      <button type="button" class="pill-btn active" data-lang="all">All</button>
+      <button type="button" class="pill-btn" data-lang="am">Amharic</button>
+      <button type="button" class="pill-btn" data-lang="om">Afaan Oromoo</button>
+      <button type="button" class="pill-btn" data-lang="en">English</button>
     </div>
   </header>
 
+  <h1 class="chapter-heading" id="chapter-heading">ምዕራፍ 1</h1>
   <main id="verses-container"></main>
+
+  <footer class="bottom-bar">
+    <button type="button" class="nav-btn" id="prev-chapter" aria-label="የቀደመ ምዕራፍ">&lt;</button>
+    <span class="bottom-ref" id="bottom-ref">ዘፍጥረት 1</span>
+    <button type="button" class="nav-btn" id="next-chapter" aria-label="ቀጣይ ምዕራፍ">&gt;</button>
+  </footer>
 
   <script src="app.js"></script>
 </body>
