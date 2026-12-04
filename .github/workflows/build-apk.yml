@@ -31,6 +31,7 @@ jobs:
           BUILD_DIR="$PWD/build_out"
           rm -rf "$BUILD_DIR"
           mkdir -p "$BUILD_DIR/gen" "$BUILD_DIR/obj" "$BUILD_DIR/apk_assets/app" "$BUILD_DIR/apk_assets/data"
+          mkdir -p android-wrapper/app/src/main/res
 
           cp -r app/* "$BUILD_DIR/apk_assets/app/"
           cp -r data/* "$BUILD_DIR/apk_assets/data/"
@@ -81,3 +82,4 @@ jobs:
         with:
           name: trilingual-bible-apk
           path: build_out/trilingual-bible.apk
+
