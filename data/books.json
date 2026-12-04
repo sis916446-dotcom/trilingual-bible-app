@@ -1,50 +1,14 @@
 [
-  {
-    "id": "01",
-    "code": "GEN",
-    "om": "Uumama",
-    "am": "ዘፍጥረት",
-    "en": "Genesis",
-    "chapters": 50
-  },
-  {
-    "id": "02",
-    "code": "EXO",
-    "om": "Ba'uu",
-    "am": "ዘጸአት",
-    "en": "Exodus",
-    "chapters": 40
-  },
-  {
-    "id": "03",
-    "code": "LEV",
-    "om": "Lewwoota",
-    "am": "ዘሌዋውያን",
-    "en": "Leviticus",
-    "chapters": 27
-  },
-  {
-    "id": "40",
-    "code": "MAT",
-    "om": "Maatewos",
-    "am": "ማቴዎስ",
-    "en": "Matthew",
-    "chapters": 28
-  },
-  {
-    "id": "43",
-    "code": "JHN",
-    "om": "Yohaannis",
-    "am": "ዮሐንስ",
-    "en": "John",
-    "chapters": 21
-  },
-  {
-    "id": "66",
-    "code": "REV",
-    "om": "Mul'ata Yohaannis",
-    "am": "የዮሐንስ ራእይ",
-    "en": "Revelation",
-    "chapters": 22
-  }
+  { "id": "01", "testament": "OT", "am": "ዘፍጥረት", "om": "Uumama", "en": "Genesis", "chapters": 50 },
+  { "id": "02", "testament": "OT", "am": "ዘጸአት", "om": "Ba'uu", "en": "Exodus", "chapters": 40 },
+  { "id": "03", "testament": "OT", "am": "ዘሌዋውያን", "om": "Lewwoota", "en": "Leviticus", "chapters": 27 },
+  { "id": "04", "testament": "OT", "am": "ዘኍልቍ", "om": "Lakkoofsa", "en": "Numbers", "chapters": 36 },
+  { "id": "05", "testament": "OT", "am": "ዘዳግም", "om": "Keessa Deebii", "en": "Deuteronomy", "chapters": 34 },
+  { "id": "19", "testament": "OT", "am": "መዝሙረ ዳዊት", "om": "Faarfannaa Daawit", "en": "Psalms", "chapters": 150 },
+  { "id": "40", "testament": "NT", "am": "ማቴዎስ", "om": "Maatewos", "en": "Matthew", "chapters": 28 },
+  { "id": "41", "testament": "NT", "am": "ማርቆስ", "om": "Marqos", "en": "Mark", "chapters": 16 },
+  { "id": "42", "testament": "NT", "am": "ሉቃስ", "om": "Luqaas", "en": "Luke", "chapters": 24 },
+  { "id": "43", "testament": "NT", "am": "ዮሐንስ", "om": "Yohaannis", "en": "John", "chapters": 21 },
+  { "id": "45", "testament": "NT", "am": "ሮሜ", "om": "Roomaa", "en": "Romans", "chapters": 16 },
+  { "id": "66", "testament": "NT", "am": "የዮሐንስ ራእይ", "om": "Mul'ata Yohaannis", "en": "Revelation", "chapters": 22 }
 ]

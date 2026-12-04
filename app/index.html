@@ -13,7 +13,7 @@
         <span class="current-ref" id="top-ref">ዘፍጥረት 1</span>
       </div>
       <div style="display:flex; gap:6px;">
-        <select id="book-select" class="version-badge" aria-label="መጽሐፍ ይምረጡ"></select>
+        <button type="button" class="version-badge" id="open-index-btn">ማውጫ</button>
         <select id="chapter-select" class="version-badge" aria-label="ምዕራፍ ይምረጡ"></select>
       </div>
     </div>
@@ -26,8 +26,21 @@
     </div>
   </header>
 
-  <h1 class="chapter-heading" id="chapter-heading">ምዕራፍ 1</h1>
-  <main id="verses-container"></main>
+  <!-- የንባብ ክፍል -->
+  <section id="reader-view">
+    <h1 class="chapter-heading" id="chapter-heading">ምዕራፍ 1</h1>
+    <main id="verses-container"></main>
+  </section>
+
+  <!-- የማውጫ ክፍል (ብሉይ ኪዳን / አዲስ ኪዳን + የመጻሕፍት ዝርዝር) -->
+  <section id="index-view" style="display:none; padding: 14px 16px 90px;">
+    <div class="filter-pills" style="margin-bottom: 12px;">
+      <button type="button" class="pill-btn active" id="tab-ot">ብሉይ ኪዳን</button>
+      <button type="button" class="pill-btn" id="tab-nt">አዲስ ኪዳን</button>
+      <button type="button" class="pill-btn" id="close-index-btn">ወደ ንባብ ተመለስ</button>
+    </div>
+    <div id="books-list"></div>
+  </section>
 
   <footer class="bottom-bar">
     <button type="button" class="nav-btn" id="prev-chapter" aria-label="የቀደመ ምዕራፍ">&lt;</button>
