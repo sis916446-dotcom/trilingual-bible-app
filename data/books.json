@@ -1,0 +1,50 @@
+[
+  {
+    "id": "01",
+    "code": "GEN",
+    "om": "Uumama",
+    "am": "ዘፍጥረት",
+    "en": "Genesis",
+    "chapters": 50
+  },
+  {
+    "id": "02",
+    "code": "EXO",
+    "om": "Ba'uu",
+    "am": "ዘጸአት",
+    "en": "Exodus",
+    "chapters": 40
+  },
+  {
+    "id": "03",
+    "code": "LEV",
+    "om": "Lewwoota",
+    "am": "ዘሌዋውያን",
+    "en": "Leviticus",
+    "chapters": 27
+  },
+  {
+    "id": "40",
+    "code": "MAT",
+    "om": "Maatewos",
+    "am": "ማቴዎስ",
+    "en": "Matthew",
+    "chapters": 28
+  },
+  {
+    "id": "43",
+    "code": "JHN",
+    "om": "Yohaannis",
+    "am": "ዮሐንስ",
+    "en": "John",
+    "chapters": 21
+  },
+  {
+    "id": "66",
+    "code": "REV",
+    "om": "Mul'ata Yohaannis",
+    "am": "የዮሐንስ ራእይ",
+    "en": "Revelation",
+    "chapters": 22
+  }
+]
