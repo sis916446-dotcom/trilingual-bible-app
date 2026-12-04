@@ -1,0 +1,23 @@
+{
+  "book": "Genesis",
+  "book_names": {
+    "om": "Uumama",
+    "am": "ዘፍጥረት",
+    "en": "Genesis"
+  },
+  "chapter": 1,
+  "verses": [
+    {
+      "verse": 1,
+      "om": "...",
+      "am": "...",
+      "en": "..."
+    },
+    {
+      "verse": 2,
+      "om": "...",
+      "am": "...",
+      "en": "..."
+    }
+  ]
+}
